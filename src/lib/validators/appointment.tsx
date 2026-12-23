@@ -19,13 +19,13 @@ export const step1PatientSchema = z.object({
 
 export const step2AppointmentSchema = z.object({
   officePreference: z.enum(officeNames, {
-    errorMap: () => ({ message: "Please select an office." }),
+    error: () => "Please select an office.",
   }),
   providerPreference: z.enum(providerNames, {
-    errorMap: () => ({ message: "Please select a provider." }),
+    error: () => "Please select a provider.",
   }),
   appointmentType: z.enum(APPOINTMENT_TYPES, {
-    errorMap: () => ({ message: "Please select an appointment type." }),
+    error: () => "Please select an appointment type.",
   }),
 });
 
