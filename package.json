@@ -73,7 +73,21 @@
       "engine.io": "6.6.13",
       "cross-spawn": "7.1.1",
       "tar": "8.0.2",
-      "domutils": "4.1.0"
+      "domutils": "4.1.0",
+      "@humanfs/node@0.16.6": "0.16.8",
+      "@isaacs/brace-expansion@5.0.0": "5.0.1",
+      "brace-expansion@1.1.12": "1.1.22",
+      "brace-expansion@2.0.2": "2.1.8",
+      "flatted@3.3.3": "3.6.1",
+      "glob@11.0.3": "14.0.9",
+      "js-yaml@4.1.0": "4.3.3",
+      "minimatch@10.0.3": "11.0.22",
+      "minimatch@3.1.2": "3.1.5",
+      "minimatch@9.0.5": "11.0.22",
+      "picomatch@2.3.1": "2.3.2",
+      "picomatch@4.0.3": "4.0.7",
+      "socket.io-parser@4.2.4": "4.2.8",
+      "ws@8.17.1": "8.23.4"
     }
   }
 }
