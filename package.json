@@ -72,7 +72,7 @@
     "overrides": {
       "engine.io": "6.6.13",
       "cross-spawn": "7.1.1",
-      "tar": "8.0.2",
+      "tar": "8.1.4",
       "domutils": "4.1.0",
       "@humanfs/node@0.16.6": "0.16.8",
       "@isaacs/brace-expansion@5.0.0": "5.0.1",

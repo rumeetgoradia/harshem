@@ -7,7 +7,7 @@ settings:
 overrides:
   engine.io: 6.6.13
   cross-spawn: 7.1.1
-  tar: 8.0.2
+  tar: 8.1.4
   domutils: 4.1.0
   '@humanfs/node@0.16.6': 0.16.8
   '@isaacs/brace-expansion@5.0.0': 5.0.1
@@ -3075,8 +3075,8 @@ packages:
     resolution: {integrity: sha512-Re10+NauLTMCudc7T5WLFLAwDhQ0JWdrMK+9B2M8zR5hRExKmsRDCBA7/aV/pNJFltmBFO5BAMlQFi/vq3nKOg==}
     engines: {node: '>=6'}
 
-  tar@8.0.2:
-    resolution: {integrity: sha512-1keL/dBVXwzliTinVjILeV/qZ2K3NNVFpg4JM1h3REOUJFamSLZmzVbCJXS6mF91//NwSaCbQ0gqmNwzE+ExCA==}
+  tar@8.1.4:
+    resolution: {integrity: sha512-ECla8hXoVFtWxeDk4vZe7841EcAwLBP+W6YqKHZ95O+GEiyw5xI94UF6fKe4jTg+fa+njyf2iaBLtpn3zzPx/g==}
     engines: {node: '>=22'}
 
   tinyexec@0.3.2:
@@ -4111,7 +4111,7 @@ snapshots:
   '@tailwindcss/oxide@4.1.11':
     dependencies:
       detect-libc: 2.0.4
-      tar: 8.0.2
+      tar: 8.1.4
     optionalDependencies:
       '@tailwindcss/oxide-android-arm64': 4.1.11
       '@tailwindcss/oxide-darwin-arm64': 4.1.11
@@ -6090,7 +6090,7 @@ snapshots:
 
   tapable@2.2.2: {}
 
-  tar@8.0.2: {}
+  tar@8.1.4: {}
 
   tinyexec@0.3.2: {}
 
